@@ -1,0 +1,8 @@
+# ILUSTRATĪVI piemēra dati (nav izmērīti) -- aizstāj ar saviem; L = 0,800 m
+# masa [g], masas kļūda [g], periods [s], perioda kļūda [s]
+0	1.266
+0.1489	1.148
+0.0804	1.187
+0.0708	1.229
+0.0641	1.231
+0.0575	1.234
